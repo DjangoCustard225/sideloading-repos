@@ -1,0 +1,24 @@
+# sideloading-repos
+
+AltStore-style sources for sideloading apps. They work in AltStore, SideStore, Feather and Autosign.
+
+## Sources
+
+| Source | Add this URL |
+|---|---|
+| YTKACE | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace.json` |
+
+## YTKACE
+
+Every release from [itzzace/YTKACE](https://github.com/itzzace/YTKACE), listed as two apps:
+
+- **YTKACE**, on YouTube's newest version (iOS 17 and newer)
+- **YTKACE for iOS 16**
+
+Each version carries its release notes. Downloads link straight to the IPAs on YTKACE's GitHub releases; this repository holds no IPAs. Screenshots come from YTKACE's repository and the icon is YouTube's App Store icon.
+
+A GitHub Actions workflow runs `scripts/make_ytkace.py` every six hours and commits any change. To update by hand, run the **Update sources** workflow from the Actions tab, or locally:
+
+```
+python3 scripts/make_ytkace.py
+```
