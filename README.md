@@ -6,14 +6,17 @@ AltStore-style sources for sideloading apps. They work in AltStore, SideStore, F
 
 | Source | Add this URL |
 |---|---|
-| YTKACE | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace.json` |
+| YTKACE (iOS 17 and newer) | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace.json` |
+| YTKACE for iOS 16 | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace-ios16.json` |
 
 ## YTKACE
 
-Every release from [itzzace/YTKACE](https://github.com/itzzace/YTKACE), listed as two apps:
+Every release from [itzzace/YTKACE](https://github.com/itzzace/YTKACE), in two sources:
 
 - **YTKACE**, on YouTube's newest version (iOS 17 and newer)
-- **YTKACE for iOS 16**
+- **YTKACE for iOS 16**, on YouTube 21.33.6
+
+Both builds use YouTube's bundle ID, so add only the source for your iOS version.
 
 Each version carries its release notes. Downloads link straight to the IPAs on YTKACE's GitHub releases; this repository holds no IPAs. Screenshots come from YTKACE's repository and the icon is YouTube's App Store icon.
 

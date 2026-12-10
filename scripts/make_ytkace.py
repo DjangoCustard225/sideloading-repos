@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds ytkace.json, an AltStore-style source for YTKACE, from its GitHub releases.
+"""Builds ytkace.json and ytkace-ios16.json, AltStore-style sources for YTKACE, from its GitHub releases.
 
 Every release with an IPA becomes a version, with its release notes. The newest IPA of
 each build is read over HTTP range requests (a few hundred KB, not the whole file) for
@@ -15,7 +15,6 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "ytkace.json"
 CACHE = ROOT / "scripts" / "ytkace-cache.json"  # what each IPA holds, by download link
 REPO = "itzzace/YTKACE"
 RAW = f"https://raw.githubusercontent.com/{REPO}/main/screenshots/source"
@@ -45,10 +44,14 @@ Open the YTKACE tab and tap the gear, or open YouTube Settings and choose YTKACE
 Source code: https://github.com/itzzace/YTKACE"""
 
 # Each release has two builds: YouTube's newest needs iOS 17, the other runs on iOS 16.
+# Each gets its own source, so the two never sit side by side (they share a bundle ID).
 VARIANTS = [
-    {"name": "YTKACE", "match": lambda n: not re.search(r"iOS1\d", n),
+    {"name": "YTKACE", "file": "ytkace.json", "id": "ytkace", "match": lambda n: not re.search(r"iOS1\d", n),
+     "about": "YTKACE on YouTube's newest version, for iOS 17 and newer.",
      "subtitle": "YouTube with downloads, SponsorBlock and Liquid Glass"},
-    {"name": "YTKACE for iOS 16", "match": lambda n: "iOS16" in n,
+    {"name": "YTKACE for iOS 16", "file": "ytkace-ios16.json", "id": "ytkace-ios16",
+     "match": lambda n: "iOS16" in n,
+     "about": "YTKACE on YouTube 21.33.6, the last YouTube for iOS 16.",
      "subtitle": "For iOS 16: YouTube with downloads and SponsorBlock"},
 ]
 
@@ -148,7 +151,6 @@ def main():
     releases = [r for r in json.loads(data) if not r.get("draft") and not r.get("prerelease")]
     icon = youtube_icon()
 
-    apps = []
     for variant in VARIANTS:
         versions, facts = [], None
         for release in releases:  # newest first
@@ -180,7 +182,7 @@ def main():
             versions.append(entry)
         if not versions:
             continue
-        apps.append({
+        app = {
             "name": variant["name"],
             "bundleIdentifier": facts.get("bundleID") or "com.google.ios.youtube",
             "developerName": "itzzace",
@@ -192,23 +194,24 @@ def main():
             "screenshots": {"iphone": [f"{RAW}/{name}" for name in SCREENSHOTS]},
             "versions": versions,
             "appPermissions": {"entitlements": [], "privacy": facts.get("privacy", [])},
-        })
+        }
+        source = {
+            "name": variant["name"],
+            "identifier": f"io.github.djangocustard225.{variant['id']}",
+            "subtitle": variant["about"],
+            "description": variant["about"] + " Every release from github.com/itzzace/YTKACE, updated every six hours.",
+            "iconURL": icon,
+            "website": "https://github.com/itzzace/YTKACE",
+            "tintColor": TINT,
+            "featuredApps": [app["bundleIdentifier"]],
+            "apps": [app],
+            "news": [],
+        }
+        out = ROOT / variant["file"]
+        out.write_text(json.dumps(source, indent=2, ensure_ascii=False) + "\n")
+        print(f"{variant['name']}: {len(versions)} versions -> {out.name}")
 
-    source = {
-        "name": "YTKACE",
-        "identifier": "io.github.djangocustard225.ytkace",
-        "subtitle": "Every YTKACE release, straight from GitHub",
-        "description": "YTKACE builds from github.com/itzzace/YTKACE, updated daily.",
-        "iconURL": icon,
-        "website": "https://github.com/itzzace/YTKACE",
-        "tintColor": TINT,
-        "featuredApps": [apps[0]["bundleIdentifier"]] if apps else [],
-        "apps": apps,
-        "news": [],
-    }
     CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True) + "\n")
-    OUT.write_text(json.dumps(source, indent=2, ensure_ascii=False) + "\n")
-    print(f"{len(apps)} apps, {sum(len(a['versions']) for a in apps)} versions -> {OUT.name}")
 
 
 if __name__ == "__main__":
