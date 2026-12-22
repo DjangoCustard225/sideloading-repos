@@ -3,7 +3,7 @@
   "identifier": "io.github.djangocustard225.ytkace-ios16",
   "subtitle": "YTKACE on YouTube 21.33.6, the last YouTube for iOS 16.",
   "description": "YTKACE on YouTube 21.33.6, the last YouTube for iOS 16. Every release from github.com/itzzace/YTKACE, updated every six hours.",
-  "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/1024x1024bb.png",
+  "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/1024x1024bb.png",
   "website": "https://github.com/itzzace/YTKACE",
   "tintColor": "FF0033",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "itzzace",
       "subtitle": "For iOS 16: YouTube with downloads and SponsorBlock",
       "localizedDescription": "YTKACE is a free, open-source YouTube enhancer and downloader with SponsorBlock, background playback, player controls and Liquid Glass.\n\n• Downloads: video, audio, Shorts and whole playlists, saved to the library, Photos or the share sheet, with backup and restore\n• Queue: play next or play last without Premium, with reorder, shuffle, loop and clear\n• Playback: background playback, PiP, loop, speed controls, gestures, tap to seek and an HLS mode\n• SponsorBlock: category controls, progress markers, skip modes and alerts\n• Interface: OLED mode, overlay controls, navigation cleanup and native share sheets\n• Liquid Glass: glass tab bar, top bar buttons, menus, sheets and player buttons on iOS 26\n• Tabs: hide, reorder and add YouTube destinations\n• Library: downloaded video, Shorts and audio players with resume support\n• Settings: searchable, in 15 languages, with a section inside YouTube's own settings\n\nOpen the YTKACE tab and tap the gear, or open YouTube Settings and choose YTKACE.\n\nSource code: https://github.com/itzzace/YTKACE",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/1024x1024bb.png",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/1024x1024bb.png",
       "tintColor": "FF0033",
       "category": "entertainment",
       "screenshots": {
@@ -37,6 +37,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "21.33.6",
+          "buildVersion": "21.33.6",
+          "marketingVersion": "1.3.0",
+          "date": "2026-12-21T20:15:04Z",
+          "localizedDescription": "YTKACE 1.3.0 on YouTube 21.33.6\n\nWhat's new:\n• Updated to YouTube 21.51.1\n• Captions in PiP\n• Rename player buttons: tap a button in the button editor, including YouTube's own ⋯ items and Loop's \"On\"\n• Swipe to the next Short with comments open (Close Comments or Keep Comments)\n• Experiments page: turn YouTube's test features on or off, with search and topic filters\n• Remove Members-Only Videos\n• Remove Upcoming Streams\n• Remove Channel List on Subscriptions\n• Remove Join Button\n• Remove the ⓘ, sort and community buttons at the top of comments\n• Keep Previews Muted\n• Keep Tab Bar Visible\n• Disable Hints\n• Open Copied Link\n• Mute, Share and Copy Link player buttons\n• Original Audio: play the video's own language instead of an AI dub\n• Lock Hold Speed and Turn Off Hold to Speed Up\n• Turn Off Chapter Snapping\n• Time Left and 24-Hour End Time\n• Remove Fullscreen Title\n• Pinch zoom can be turned off\n• Queue: Only Add Queued Videos and Remove Watched from Queue\n• Shorts: remove the Shorts menu, ✦, Mute, More, channel, Subscribe, video title, links, progress bar, comment box and top bar\n• Shorts settings reorganized into Top Bar, Side Buttons, Video Info and When Paused\n• SponsorBlock: Mute segments, Duration Without Segments, Full Video Label, and see or replace your User ID\n• New tab choices: Movies, Courses, Playables and Charts\n• iPhone Duo Laptop OLED Black\n• Hide Premium Promos now also hides Get Premium on the You page and the Premium shelf on Home\n• Remove Mixes, Remove Posts and Remove Horizontal Shelves catch more, including news shelves\n• Loop now uses YouTube's own repeat, so videos play to the very end\n• Round account photos and faster gear submenus in Glass Menus\n\nFixed:\n• Feed jumping when ads were removed\n• Loop stopping after a while\n• Blank You tab after renaming it\n• Quality menu not reopening\n• Captions turning back on with Always Off\n• Remove Live on Home\n• Remove Notifications Button hiding a Notifications tab\n• Shorts auto-scroll skipping Shorts\n• Glass sheets cut off (one row and long sheets), in light mode, too wide in landscape, and the account switcher rows\n• Glass tab bar fill on quick drags\n• Back button and Accounts sharing one glass\n• Player buttons in light mode\n• Live pill text with glass player controls\n• Low Contrast on Shorts\n• iPad fullscreen bar\n• More videos cards covering the fullscreen buttons\n• App icon with a changed bundle ID, and the picker showing the current icon\n• Premium pop-ups still showing\n• TV Streams playing a dub instead of the original audio\n• Avoid Camera Hole leaving a 1pt gap",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_iOS16_21.33.6.ipa",
+          "size": 135074394,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "21.33.6",
           "buildVersion": "21.33.6",
