@@ -22,7 +22,7 @@ Both builds use YouTube's bundle ID, so add only the source for your iOS version
 
 Each version carries its release notes. Downloads link straight to the IPAs on YTKACE's GitHub releases; this repository holds no IPAs. Screenshots come from YTKACE's repository and the icon is YouTube's App Store icon.
 
-A GitHub Actions workflow runs `scripts/make_ytkace.py` every six hours and commits any change. To update by hand, run the **Update sources** workflow from the Actions tab, or locally:
+A GitHub Actions workflow runs `scripts/make_ytkace.py` every hour and commits any change. To update by hand, run the **Update sources** workflow from the Actions tab, or locally:
 
 ```
 python3 scripts/make_ytkace.py
@@ -34,7 +34,7 @@ Every release from [xenios-jp/XeniOS](https://github.com/xenios-jp/XeniOS), the 
 
 Each version carries its release notes. Downloads link straight to the IPAs on XeniOS's GitHub releases; this repository holds no IPAs.
 
-The **Update sources** workflow runs `scripts/make_xenios.py` every six hours alongside YTKACE. To run it locally:
+The **Update sources** workflow runs `scripts/make_xenios.py` every hour alongside YTKACE. To run it locally:
 
 ```
 python3 scripts/make_xenios.py
@@ -46,7 +46,7 @@ Every nightly iOS build from [ARMSX2/ARMSX2](https://github.com/ARMSX2/ARMSX2), 
 
 Each version carries its release notes. Downloads link straight to the IPAs on ARMSX2's GitHub releases; this repository holds no IPAs.
 
-The **Update sources** workflow runs `scripts/make_armsx2_nightly.py` every six hours alongside the other sources. To run it locally:
+The **Update sources** workflow runs `scripts/make_armsx2_nightly.py` every hour alongside the other sources. To run it locally:
 
 ```
 python3 scripts/make_armsx2_nightly.py
