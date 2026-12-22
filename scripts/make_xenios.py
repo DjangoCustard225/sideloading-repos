@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "scripts" / "xenios-cache.json"  # what each IPA holds, by download link
 REPO = "xenios-jp/XeniOS"
-ICON = "https://github.com/xenios-jp.png"
+ICON = "https://raw.githubusercontent.com/xenios-jp/XeniOS/xenios/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png"
 TINT = "107C10"
 
 DESCRIPTION = """XeniOS is the iOS and iPadOS port of Xenia, the Xbox 360 Emulator Research project.

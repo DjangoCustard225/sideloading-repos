@@ -3,7 +3,7 @@
   "identifier": "io.github.djangocustard225.xenios",
   "subtitle": "Xbox 360 emulator for iPhone and iPad.",
   "description": "Every release of XeniOS from github.com/xenios-jp/XeniOS, updated every six hours.",
-  "iconURL": "https://github.com/xenios-jp.png",
+  "iconURL": "https://raw.githubusercontent.com/xenios-jp/XeniOS/xenios/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
   "website": "https://xenios.jp",
   "tintColor": "107C10",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "xenios-jp",
       "subtitle": "Xbox 360 emulator for iPhone and iPad",
       "localizedDescription": "XeniOS is the iOS and iPadOS port of Xenia, the Xbox 360 Emulator Research project.\n\n• Plays Xbox 360 games on iPhone and iPad with JIT compilation\n• Supports external controllers and touch controls\n• System Link multiplayer over local network or XLink Kai\n• Spatial audio with head tracking support via PHASE\n• Voice chat microphone support\n\nSetup guides and documentation: https://xenios.jp\nSource code: https://github.com/xenios-jp/XeniOS",
-      "iconURL": "https://github.com/xenios-jp.png",
+      "iconURL": "https://raw.githubusercontent.com/xenios-jp/XeniOS/xenios/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
       "tintColor": "107C10",
       "category": "games",
       "versions": [
