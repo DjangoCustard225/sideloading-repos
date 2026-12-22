@@ -8,6 +8,7 @@ AltStore-style sources for sideloading apps. They work in AltStore, SideStore, F
 |---|---|
 | YTKACE (iOS 17 and newer) | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace.json` |
 | YTKACE for iOS 16 | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace-ios16.json` |
+| XeniOS | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/xenios.json` |
 
 ## YTKACE
 
@@ -24,4 +25,16 @@ A GitHub Actions workflow runs `scripts/make_ytkace.py` every six hours and comm
 
 ```
 python3 scripts/make_ytkace.py
+```
+
+## XeniOS
+
+Every release from [xenios-jp/XeniOS](https://github.com/xenios-jp/XeniOS), the iOS and iPadOS port of Xenia (Xbox 360 emulator).
+
+Each version carries its release notes. Downloads link straight to the IPAs on XeniOS's GitHub releases; this repository holds no IPAs.
+
+The **Update sources** workflow runs `scripts/make_xenios.py` every six hours alongside YTKACE. To run it locally:
+
+```
+python3 scripts/make_xenios.py
 ```

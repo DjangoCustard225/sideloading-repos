@@ -1,0 +1,30 @@
+{
+ "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa": {
+  "build": "12582",
+  "bundleID": "com.xenios.jp",
+  "minOS": "26.0",
+  "privacy": [
+   {
+    "name": "Camera",
+    "usageDescription": "The camera scans the QR code on your new device so it can sign in to your account."
+   },
+   {
+    "name": "FaceID",
+    "usageDescription": "Face ID confirms it\u2019s you before another device signs in to your account."
+   },
+   {
+    "name": "LocalNetwork",
+    "usageDescription": "System Link uses your local network to play with other devices running XeniOS or Xenia, and with an XLink Kai engine on your network. XeniOS also uses it to pair with this device and reach its debug service when it turns on JIT."
+   },
+   {
+    "name": "Microphone",
+    "usageDescription": "Voice chat in games uses your microphone, like a headset on the first controller."
+   },
+   {
+    "name": "Motion",
+    "usageDescription": "Head tracking adjusts spatial audio to your head movement when using the PHASE audio backend with supported headphones."
+   }
+  ],
+  "version": "2.4.7"
+ }
+}
