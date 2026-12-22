@@ -1,0 +1,18 @@
+{
+ "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa": {
+  "build": "261",
+  "bundleID": "com.armsx2.ios.nightly",
+  "minOS": "17.4",
+  "privacy": [
+   {
+    "name": "LocalNetwork",
+    "usageDescription": "ARMSX2 uses local network access for PS2 online play through DEV9 sockets."
+   },
+   {
+    "name": "Motion",
+    "usageDescription": "ARMSX2 uses device motion to control the emulated right analog stick when Gyroscope Camera is enabled."
+   }
+  ],
+  "version": "2.7.0-nightly.20261220.1041"
+ }
+}

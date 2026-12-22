@@ -9,6 +9,7 @@ AltStore-style sources for sideloading apps. They work in AltStore, SideStore, F
 | YTKACE (iOS 17 and newer) | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace.json` |
 | YTKACE for iOS 16 | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace-ios16.json` |
 | XeniOS | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/xenios.json` |
+| ARMSX2 Nightly | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/armsx2-nightly.json` |
 
 ## YTKACE
 
@@ -37,4 +38,16 @@ The **Update sources** workflow runs `scripts/make_xenios.py` every six hours al
 
 ```
 python3 scripts/make_xenios.py
+```
+
+## ARMSX2 Nightly
+
+Every nightly iOS build from [ARMSX2/ARMSX2](https://github.com/ARMSX2/ARMSX2), a PlayStation 2 emulator for ARM64 platforms.
+
+Each version carries its release notes. Downloads link straight to the IPAs on ARMSX2's GitHub releases; this repository holds no IPAs.
+
+The **Update sources** workflow runs `scripts/make_armsx2_nightly.py` every six hours alongside the other sources. To run it locally:
+
+```
+python3 scripts/make_armsx2_nightly.py
 ```
