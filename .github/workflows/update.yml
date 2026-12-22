@@ -26,6 +26,8 @@ jobs:
         run: python scripts/make_xenios.py
       - name: Build armsx2-nightly.json
         run: python scripts/make_armsx2_nightly.py
+      - name: Build redditfilter.json
+        run: python scripts/make_redditfilter.py
       - name: Commit changes
         run: |
           if git diff --quiet; then echo "No changes"; exit 0; fi

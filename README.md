@@ -10,6 +10,7 @@ AltStore-style sources for sideloading apps. They work in AltStore, SideStore, F
 | YTKACE for iOS 16 | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/ytkace-ios16.json` |
 | XeniOS | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/xenios.json` |
 | ARMSX2 Nightly | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/armsx2-nightly.json` |
+| RedditFilter | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/redditfilter.json` |
 
 ## YTKACE
 
@@ -50,4 +51,16 @@ The **Update sources** workflow runs `scripts/make_armsx2_nightly.py` every hour
 
 ```
 python3 scripts/make_armsx2_nightly.py
+```
+
+## RedditFilter
+
+Every release from [and101/RedditFilter](https://github.com/and101/RedditFilter), an iOS tweak that filters ads and unwanted content from Reddit.
+
+Each version carries its release notes. Downloads link straight to the IPAs on RedditFilter's GitHub releases; this repository holds no IPAs. The icon is Reddit's App Store icon.
+
+The **Update sources** workflow runs `scripts/make_redditfilter.py` every hour alongside the other sources. To run it locally:
+
+```
+python3 scripts/make_redditfilter.py
 ```
