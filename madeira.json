@@ -1,0 +1,144 @@
+{
+  "name": "Madeira",
+  "identifier": "io.github.djangocustard225.madeira",
+  "subtitle": "Windows PC games on iPhone, no jailbreak.",
+  "description": "Every release from github.com/willfaust/Madeira, updated every hour.",
+  "iconURL": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+  "website": "https://github.com/willfaust/Madeira",
+  "tintColor": "7B68EE",
+  "featuredApps": [
+    "com.willfaust.madeora"
+  ],
+  "apps": [
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "Will Faust",
+      "subtitle": "Windows PC games on iPhone",
+      "localizedDescription": "Madeira runs x86-64 and x86 Windows PC games on an iPhone without a jailbreak, using FEX-Emu, Wine and DXMT.\n\nRequirements\n• iOS 26 or later\n• JIT, through StikDebug or the built-in StikJIT helper\n• An Apple ID to sideload it\n\nSource code: https://github.com/willfaust/Madeira",
+      "iconURL": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "7B68EE",
+      "category": "games",
+      "screenshots": [
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/library.png",
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/store.png",
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/settings.png",
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/search.png"
+      ],
+      "versions": [
+        {
+          "version": "0.3.6",
+          "date": "2026-12-24T23:35:44Z",
+          "localizedDescription": "New since 0.3.4 (there is no public 0.3.5: everything made for it is in here)\n- Christmas look on December 24 and 25: snow and lights in the Library and on the starting screen, with soft fireworks while a game starts. The snowflake button at the top of the Library changes it or turns it off\n- On January 1 the app's spinners are small fireworks\n- Pause in the in-game menu holds a game that has no pause of its own (not on Wine Linux)\n- With touch controls, the iPhone vibrates where a controller would\n- Touch controls can hide when nobody uses them: \"Hide when not used\" in the in-game menu, set to Never at first\n- When nothing can control the game, one line says where the touch controls are\n- \"Fix this game automatically\" reads a game's log many times faster\n- Counter-Strike 2: \"Steam's online service\" on the game's Fixes page, off until you turn it on. Read the warning there first: nobody has tried it on a device yet, and a VAC ban is permanent\n- Batch files find the small Windows tools they call, windows that opened off the screen come back, and a folder or drive can be added on copies signed with another App ID\n- Xbox: a calmer download screen, asks for the right sign-in token in games that use PlayFab, and the game's own program is started instead of a helper\n- Copies of a game from another store get that game's settings too\n- Repairs for video, memory, DirectX 9, 11 and 12, and games that quit at start\n- New or updated settings and fixes for Counter-Strike 2, Resident Evil Requiem, Escape the Backrooms, Rocket League from Epic, Heroes of Might and Magic 3 from GOG, Hades, Hades II, Dark Souls: Remastered, Dying Light, Need for Speed: The Run, Hi-Fi RUSH and more\n- Seven pull requests are in: Steam downloads unpack on several cores, lighter work in Wine's server and log reading, and building for the iOS Simulator\n\nBefore you install\n- It installs over the version you have and uses the same app ID. The build number is 306.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.6-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
+          "minOSVersion": "26.0",
+          "buildVersion": "306"
+        },
+        {
+          "version": "0.3.4",
+          "date": "2026-12-24T16:41:45Z",
+          "localizedDescription": "New since 0.3.3\n- When a game fails the same way twice, Madeira tries the fix it knows for that at the next start, and keeps it only if it helped. Each game has its own switch: \"Fix this game automatically\"\n- 32-bit programs made with .NET 6 or newer no longer stop at start over a missing language data file\n- Settings changed on a game's page are kept when Madeira is swiped away or a download ends\n- Controllers: buttons no longer reach the page behind an open window or question, and a steady rumble no longer stops after 30 seconds\n- Touch and keyboard: two controls on one key no longer let go together, and holding a key on Wine Linux survives pressing another\n- Save backups made in the first run are found by games again; removing an old version of a mod no longer takes out the new one's plugin\n- GOG cloud saves are on again: an older save no longer replaces a newer one when the folder name differs only in capitals\n- Xbox: a new way to read which games you own, and Xbox start-up no longer holds up the launch\n- Safer downloads and installs for Epic, GOG, itch.io, EA and Xbox, and safer moves between drives\n- Sound that was silent before in 8-bit and 24-bit formats\n- Many repairs for DirectX 9, 10, 11 and 12, OpenGL, 32-bit games, memory and games that hang while closing\n- New settings for Black Ops III, Resident Evil Requiem, BeamNG.drive, Roblox Studio, PRAGMATA, SpaceEngine, Slay the Spire 2 on iPhone, and Sonic & SEGA All-Stars Racing. None has a device test on record yet\n- New credits page\n\nGood to know\n- After Stop on the starting screen, Madeira closes itself 30 seconds later if the game is still running. Quit game already did this.\n- The build number now follows the name: 0.3.4 is build 304.\n\nBefore you install\n- It installs over the version you have and uses the same app ID.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.4-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+          "size": 426374210,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.3",
+          "date": "2026-12-24T11:05:15Z",
+          "localizedDescription": "New since 0.3.2\n- MIDI music plays through a built-in synthesizer instead of silence\n- Screen effects (Crisp, Vivid, Cinema, Old TV, Black and white) and, on iOS 26, Smooth motion\n- Amazon Games store: sign in, install and play what you own there\n- Compatibility page in Settings: how each game ran when tested, and on which build\n- Aspect ratio mods, button macros, a radial menu for touch, a screenshot button and a magnifier\n- Xbox cloud saves repaired\n- Wine Linux can start Helldivers 2 and Back 4 Blood from Steam\n- Many repairs for DirectX 9, 11 and 12, controllers, video and OpenGL\n\nFor now: GOG cloud saves are switched off from the server until the next version.\n\nBefore you install\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.236 from camhoc/Madeira, under its new name. If you already have that nightly, there is nothing new here for you.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.3-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "size": 413401883,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.2",
+          "date": "2026-12-24T09:54:32Z",
+          "localizedDescription": "New since 0.3.1\n- Xbox: the app no longer closes when Xbox refuses a sign-in. It shows what Xbox said instead\n- Every game page has an engine choice: Automatic, Wine iOS or Wine Linux\n- Touch buttons can have a long press delay\n- Updates for Workshop items, itch.io and Game Jolt games keep the old version, saves and mods safe until they are done\n- Save backups also take folders named Steam, Logs or Cache inside a game's own folder\n- Repairs for sound, memory, windows and Direct3D 12\n- New or updated settings for about 40 games, among them Persona 5 Royal, Deep Rock Galactic, Red Dead Redemption, State of Decay 2 and Company of Heroes 2\n\nBefore you install\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.235 from camhoc/Madeira, under its new name. If you already have that nightly or a newer one, there is nothing new here for you.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
+          "size": 405523884,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.1",
+          "date": "2026-12-24T08:25:26Z",
+          "localizedDescription": "New since 0.3.0\n- Xbox library, with Game Pass subscriptions and the Game Pass catalog, by Adventures\n- Logitech mice: Mouse 4 and 5 can be held (iPadOS asks for Bluetooth once)\n- Fixes for A.A.U. Black Site and Need for Speed World\n\nKnown problem: the app can close right after an Xbox sign-in. 0.3.2 fixes that.\n\nBefore you install\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.234 from camhoc/Madeira, under its new name. If you already have that nightly or a newer one, there is nothing new here for you.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.1/Madeira-0.3.1.ipa",
+          "size": 402593416,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-12-24T05:23:51Z",
+          "localizedDescription": "New since 0.2.0\n- New library look, with tabs for Library, Stores, Downloads, Settings and Search\n- Game Jolt and Battle.net support\n- Game pages list the fixes for that game, each with a switch\n- Get Help: send a report from the app and get an answer for known problems\n- Mods page, sharing for touch layouts, and tools to move or remove several games at once\n- OpenGL, Vulkan and OpenCL on Metal (WineMetalGL, MetalVulkan, MetalCL), plus Wine and FEX fixes, all by BOR1NG\n- Wine 11.22, with newer FEX and DXMT\n- A second engine, Wine Linux, by @twentyrru, using work by Zagrios\n- Many fixes for crashes, memory use, controllers and single games\n\nBefore you install\n- It installs over 0.2.0 and uses the same app ID.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n- If you already have nightly 234, 235 or 236, stay on it: they are newer. They come out here as 0.3.1, 0.3.2 and 0.3.3.\n- New versions come out here from now on.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
+          "size": 397516646,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-11-04T03:29:04Z",
+          "localizedDescription": "### New\n- More stores. Madeira has a new GOG section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new EA app section: sign in, see your library and download games without the EA app. A new itch.io store shows your itch.io games and free games, and downloads and installs them, .7z archives included. Epic Games now handles game downloads and cloud saves together.\n- Store tabs. With more than one store on the library page, a row of tabs at the top (All, Steam, Other, GOG, itch.io, Epic, EA) shows one store at a time. All is the page as before; the tab you pick is remembered.\n- Steam:\n  - DLC downloads with the game, with a switch per DLC\n  - beta branches, with beta codes\n  - a Workshop page per game\n  - achievements\n  - choosing the game's language\n  - downloading from a PC on the same network\n  - faster repairs\n  - a switch that turns Steam Cloud off\n- A redesigned library. Game details pages, a starting screen, and Settings split into pages. You can also turn on a zoomable grid in Settings › Appearance › New library grid.\n- Recommended settings for many games, with Reset to Recommended. Share Setup sends a game's setup to someone else.\n- Get Help from Claude on a game's page shares a fixes guide together with your log and config.\n- Translations: German, Spanish, Korean, Brazilian Portuguese and Russian.\n- External drives, save backups and Home Screen shortcuts.\n- Games and downloads keep running when you leave Madeira.\n- Wine Mono and Wine Gecko download for you, without Wine's download windows.\n- Graphics:\n  - MetalFX upscaling per game\n  - experimental frame generation\n  - a per-game picker for the graphics card the game sees\n  - FPS limits, including 40 FPS on 120 Hz screens\n  - an optional thermal frame cap\n- The performance overlay has a Column layout that you can drag anywhere on the screen.\n- Controllers and touch controls:\n  - rumble, adaptive triggers and the lightbar on real controllers\n  - an optional DualSense / DirectInput mode\n  - gyro aim and turbo\n  - touch control gesture zones\n  - a size slider per touch control, and the editor's panels close when you tap outside them\n  - a Button style for touch controls: Glass (Liquid Glass) or Solid (plain opaque buttons), in the in-game menu and in Settings › Appearance\n- On iPad: Command-V pastes into games, and the mouse wheel scrolls.\n- On iPhone: a Bluetooth or USB mouse works with AssistiveTouch on; mouse-look no longer stops at the screen edges.\n- JIT: Madeira offers StikDebug when the built-in helper is not available.\n\n### Fixed\n- Native D3D12: many fixes, including DXIL tessellation, shader caching and faster pipeline builds.\n- Memory and JIT: many fixes, so large 64-bit and 32-bit games crash less often.\n- Per-game AVX / AVX2, for games that quit with c000001d.\n- Steam CEG games can start through Madeira Dock.\n- Launchers that offered to install a game that was already installed: Madeira Dock now writes the Registry values from a game's install scripts before the start, as Steam's desktop client does.\n- Rockstar Games Launcher / Social Club 2.4.0.296 (the update of 3 November) loads its pages again.\n- The touch controls' Opacity slider now fades the buttons on iOS 26; it only faded their labels before.\n- Game pills: the 32-bit / 64-bit and DirectX pills under each game are gone, because they were often wrong. The size pill stays.\n\n### Known issues\n- Some Steam games with CEG copy protection still stop with \"Madeira Dock stopped\" on first start.\n- The GOG and EA app sections are new. Please send a log if something goes wrong.\n\n### Install\n- Requires iOS 26 or later. In-app pairing and the Madeira JIT shortcut need iOS 27.\n- If your sideloader asks whether to keep app extensions, keep them: Madeira's in-app JIT runs in one.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device.\n\n### Not included\nThe Microsoft Visual C++ runtime DLLs are not redistributed (see legal/THIRD-PARTY-NOTICES.md). Building from source: tools/fetch-vcruntime.md.\n\nThanks to everyone who sent pull requests, logs and test results since 0.1.3.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+          "size": 186400561,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-10-03T16:49:54Z",
+          "localizedDescription": "### New\n- In-app JIT: no StikDebug needed. Madeira can enable JIT by itself through a bundled helper built on StikJIT. On iOS 27 it pairs with the iPhone it runs on: in Settings › Privacy & Security › Developer Mode, tap Pair with Madeira and enter the PIN Madeira shows. No computer needed. On iOS 26, import a pairing file instead. The pairing is kept in the Keychain. StikDebug still works. (#127)\n- Play turns JIT on for you. If JIT is off, Play enables it and then starts the game. The button reads Starting JIT meanwhile.\n- Madeira JIT shortcut (iOS 27, optional). LocalDevVPN's loopback does not work over cellular data. The shortcut connects LocalDevVPN, turns Cellular Data off when there is no Wi-Fi, and puts both back once the game has started, along with any VPN you were using. Add it during setup or in Settings › JIT.\n- Steam Cloud saves for installed Steam games, on by default. Saves sync before and after you play, and the cloud copy is backed up before it is replaced. (#130)\n- A controller as keyboard and mouse, chosen per game, with a Controller binds page. DirectInput is now a per-game choice too. (#128)\n- Setup starts by installing LocalDevVPN when it is missing. It opens once more after this update, so you can pick one of the new JIT options.\n\n### Fixed\n- Games start faster: Wine starts as soon as the wineserver is ready, not after a fixed 2 s. (#125)\n- Cuphead (#107), Nine Sols (#108) and Hades II (#119, #120) now run, and Steam app info with escaped quotes is read correctly (#118).\n- JIT errors now explain the problem and offer a fix: Pair Again or Connect LocalDevVPN. The error also shows on the Settings tab.\n\n### Known issues\n- With Wi-Fi and Cellular Data both off, LocalDevVPN cannot connect, so JIT cannot be enabled, even with the shortcut. Connect LocalDevVPN while a network is available.\n\n### Install\n- Requires iOS 26 or later. In-app pairing and the Madeira JIT shortcut need iOS 27.\n- If your sideloader asks whether to keep app extensions, keep them: Madeira's in-app JIT runs in one.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device.\n- First-run setup walks you through JIT. Settings shows JIT and Memory+ with green checks and says Ready to play.\n\n### Not included\nThe Microsoft Visual C++ runtime DLLs are not redistributed (see legal/THIRD-PARTY-NOTICES.md). Building from source: tools/fetch-vcruntime.md.\n\nThanks to Dan Perks (@danperks) for in-app JIT and pairing, Jesse (@JesseLovelace) for Steam Cloud saves, faster launches and the game fixes, and Nick (@125hz) for keyboard-and-mouse controllers.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.3/Madeira-0.1.3.ipa",
+          "size": 145554426,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-10-03T05:43:06Z",
+          "localizedDescription": "### Fixed\n- Direct3D 9 and Direct3D 11 games run on iOS 26 again. The graphics layer's built-in shader library was compiled for the newest Metal version (4.1), which only iOS 27 understands, so on iOS 26 every 64-bit D3D11 game and every 32-bit D3D9 and D3D11 game failed at start-up (\"This library is using language version 4.1 which is not supported on this OS\"). The library now targets Metal 3.1, which every supported iOS accepts. Affects v0.1.0 and v0.1.1. (#129)\n\n### Install\n- Requires iOS 26 or later.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device.\n- Enable JIT with Madeira's Enable JIT button (StikDebug). Settings shows JIT and Memory+ with green checks and says Ready to play.\n\n### Not included\nThe Microsoft Visual C++ runtime DLLs are not redistributed (see legal/THIRD-PARTY-NOTICES.md). Building from source: tools/fetch-vcruntime.md.\n\nThanks to Nick (@125hz) for tracking this down.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.2/Madeira-0.1.2.ipa",
+          "size": 142471753,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-10-02T08:54:33Z",
+          "localizedDescription": "### Fixed\n- Games start on iOS 26 again for free-Apple-ID installs. Those installs get a smaller (63 GB) address map, on which Madeira's JIT memory setup failed, so every launch ended with \"The session could not start\". (#109)\n- Enabling JIT from StikDebug's own app list no longer crashes Madeira when a game starts. Madeira now explains how to enable JIT from its own Enable JIT button instead. (#109)\n- When a session can't start, Madeira now says why. (#109)\n- Games with a shared data section that isn't aligned to the iPhone's 16 KB memory pages now load. (#110)\n- Small 64-bit games built without relocation data now start. (#111)\n- The user profile's AppData\\LocalLow folder now exists. Games and Steam components that keep files there work, and some no longer crash at start. (#112)\n- A Steam launch that fails because the game couldn't be loaded now says so, instead of a generic \"code 45\". (#113)\n\n### Changed\n- Liquid metal is now a toggle in Settings › Appearance, off by default, with the system's Liquid Glass as the default look. It fades in and out.\n- Dark-mode metal highlights are a little dimmer. The ambient light around library cards is tighter and gentler on very bright artwork.\n- Diagnostic logs now begin with the device, system and signing set-up ([device] lines), with no names or identifiers.\n\n### Install\n- Requires iOS 26 or later.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device.\n- Enable JIT with Madeira's Enable JIT button (StikDebug). Settings shows JIT and Memory+ with green checks and says Ready to play.\n\n### Not included\nThe Microsoft Visual C++ runtime DLLs are not redistributed (see legal/THIRD-PARTY-NOTICES.md). Building from source: tools/fetch-vcruntime.md.\n\nThanks to Nick (@125hz) for the launch and loader fixes in this release.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.1/Madeira-0.1.1.ipa",
+          "size": 142473173,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-10-01T08:46:35Z",
+          "localizedDescription": "Madeira runs Windows PC games on iPhone in a single app: FEX-Emu translates x86-64 to ARM64, a Wine 11 fork runs as ARM64EC, DXMT maps Direct3D 11 to Metal, and Direct3D 12 runs natively.\n\n### Install\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device. Settings should show both JIT and Memory+ green before you play.\n- Games need JIT: enable it with StikDebug (the app's Enable JIT button). Settings shows JIT and Memory+ status and says Ready to play when both are on.\n- Requires iOS 17 or later; the interface is designed for iOS 26.\n\n### In this build\n- Liquid metal in place of Liquid Glass on the navigation bar's buttons, the tab bar and the Desktop button, with a metal rim on the tab bar's lens and the search field (MADEIRA_GLASS_SKIN=0 / MADEIRA_LIQUID_METAL=0 in madeira.cfg turn them off).\n- Library: ambient light around game artwork, a card press animation, icon-only tab bar.\n- fastsync is the default sync engine.\n- New app icon.\n\n### Not included\nThe Microsoft Visual C++ runtime DLLs are not redistributed (see legal/THIRD-PARTY-NOTICES.md). Building from source: tools/fetch-vcruntime.md.\n\nLicenses and third-party notices are in the app bundle (legal/, licenses/) and in this repository.",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.0/Madeira-0.1.0.ipa",
+          "size": 142433883,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.cs.allow-jit",
+          "get-task-allow"
+        ],
+        "privacy": [
+          {
+            "name": "BluetoothAlways",
+            "usageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down."
+          },
+          {
+            "name": "LocalNetwork",
+            "usageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network."
+          },
+          {
+            "name": "PhotoLibraryAdd",
+            "usageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
+          }
+        ]
+      }
+    }
+  ],
+  "news": []
+}

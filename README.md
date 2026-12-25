@@ -11,6 +11,7 @@ AltStore-style sources for sideloading apps. They work in AltStore, SideStore, F
 | XeniOS | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/xenios.json` |
 | ARMSX2 Nightly | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/armsx2-nightly.json` |
 | RedditFilter | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/redditfilter.json` |
+| Madeira | `https://raw.githubusercontent.com/DjangoCustard225/sideloading-repos/main/madeira.json` |
 
 ## YTKACE
 
@@ -63,4 +64,16 @@ The **Update sources** workflow runs `scripts/make_redditfilter.py` every hour a
 
 ```
 python3 scripts/make_redditfilter.py
+```
+
+## Madeira
+
+Every release from [willfaust/Madeira](https://github.com/willfaust/Madeira), which runs Windows PC games on iPhone without a jailbreak. It needs iOS 26 or later and JIT ([setup](https://github.com/willfaust/Madeira/blob/main/docs/JIT.md)).
+
+Each version carries its release notes. Downloads link straight to the IPAs on Madeira's GitHub releases; this repository holds no IPAs. The icon and screenshots come from Madeira's repository.
+
+The **Update sources** workflow runs `scripts/make_madeira.py` every hour alongside the other sources. To run it locally:
+
+```
+python3 scripts/make_madeira.py
 ```
