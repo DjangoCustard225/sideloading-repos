@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1f2a44"/></linearGradient></defs>
+  <rect width="1200" height="260" rx="24" fill="url(#bg)"/>
+  <text x="70" y="128" font-size="58" font-weight="700" fill="#ffffff">sideloading-repos</text>
+  <text x="72" y="178" font-size="25" fill="#9fb0c8">AltStore-style sources, updated every hour</text>
+  <rect x="880" y="55" width="62" height="62" rx="15" fill="#FF0033"/><rect x="954" y="55" width="62" height="62" rx="15" fill="#107C10"/><rect x="1028" y="55" width="62" height="62" rx="15" fill="#2C5AA0"/><rect x="880" y="129" width="62" height="62" rx="15" fill="#FF4500"/><rect x="954" y="129" width="62" height="62" rx="15" fill="#7B68EE"/>
+  <rect x="1029.5" y="130.5" width="59" height="59" rx="14" fill="none" stroke="#9fb0c8" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M1059 145v30M1044 160h30" stroke="#9fb0c8" stroke-width="4" stroke-linecap="round"/>
+</svg>
