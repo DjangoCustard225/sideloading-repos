@@ -1,11 +1,3 @@
-<h1 align="center">Add a source</h1>
-
-<p align="center">
-  <b>Copy a URL</b> &nbsp;➜&nbsp; <b>paste it into AltStore, SideStore, Feather or Autosign</b>
-</p>
-
----
-
 <p align="center">
   <a href="https://github.com/itzzace/YTKACE"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/1024x1024bb.png" alt="YTKACE" width="96"></a>
 </p>
