@@ -34,5 +34,41 @@
    }
   ],
   "version": "2026.50.0"
+ },
+ "https://github.com/and101/RedditFilter/releases/download/v2026.50.0-1.4.6/RedditFilter_2026.50.0-1.4.6.ipa": {
+  "build": "688210",
+  "bundleID": "com.reddit.Reddit",
+  "minOS": "16.0",
+  "privacy": [
+   {
+    "name": "Calendars",
+    "usageDescription": "Reddit needs access to your calendar to operate the community calendar widget."
+   },
+   {
+    "name": "Camera",
+    "usageDescription": "Use your camera to record videos. See our Privacy Policy for more information."
+   },
+   {
+    "name": "FaceID",
+    "usageDescription": "Reddit needs access to Face ID to unlock your Vault."
+   },
+   {
+    "name": "Microphone",
+    "usageDescription": "Reddit needs access to your microphone to post videos with audio."
+   },
+   {
+    "name": "PhotoLibraryAdd",
+    "usageDescription": "Reddit needs permission to save photos and videos to your photo library."
+   },
+   {
+    "name": "PhotoLibrary",
+    "usageDescription": "Reddit needs access to your photo library to post, save, and upload photos or videos."
+   },
+   {
+    "name": "UserTracking",
+    "usageDescription": "This allows Reddit to provide you with a better ads experience."
+   }
+  ],
+  "version": "2026.50.0"
  }
 }
